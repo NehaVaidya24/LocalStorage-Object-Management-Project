@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="object.css" />
+  </head>
+  <body>
+    <div class="container">
+      <input
+        type="text"
+        id="name"
+        name="name"
+        value=""
+        placeholder="Enter Name"
+      />
+      <input
+        type="text"
+        id="age"
+        name="=age"
+        value=""
+        placeholder="Enter Age"
+      />
+      <input
+        type="text"
+        id="city"
+        name="city"
+        value=""
+        placeholder="Enter City"
+      />
+      <br /><br />
+      <button id="btn1" name="btn1" onclick="storeData()">Store Data</button>
+      <button id="btn2" name="btn2" onclick="retrieveData()">
+        Retrive Data
+      </button>
+      <button id="btn3" name="btn3" onclick="removeData()">Remove Data</button>
+      <button id="btn4" name="btn4" onclick="removeAll()">
+        Clear All Data
+      </button>
+      <span id="parent"></span>
+    </div>
+    <script src="object.js"></script>
+  </body>
+</html>
